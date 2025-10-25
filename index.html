@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Clases y objetos</h1>
+  <p id="output"></p>
+
+  <script src="vehiculo.js"></script>
+  <script>
+    const miCarro = new Carro("Toyota", "Corolla", 2020);
+    document.getElementById("output").innerHTML += "<br>" + miCarro.propiedad();
+  </script>
+
+  <script src="Avion.js"></script>
+  <script>
+    const miAvion = new AvionComercial("Boeing", "747", 2025);
+    document.getElementById("output").innerHTML += "<br>" + miAvion.propiedad();
+  </script>
+
+  <script src="Barco.js"></script>
+  <script>
+    const miBarco = new BarcoDeCarga("Maersk", "Container", 200);
+    document.getElementById("output").innerHTML += "<br>" + miBarco.propiedad();
+  </script>
+
+  <script src="Espacial.js"></script>
+  <script>
+    const miNave = new CarroEspacial("SpaceX", "Starship", 2050);
+    document.getElementById("output").innerHTML += "<br>" + miNave.propiedad();
+  </script>
+
+  <script src="Motocicleta.js"></script>
+  <script>
+    const miMotocicleta = new MotocicletaDeportiva("Ninja", "ZX-10R", 2019);
+    document.getElementById("output").innerHTML += "<br>" + miMotocicleta.propiedad();
+  </script>
+
+</body>
+</html>
+
